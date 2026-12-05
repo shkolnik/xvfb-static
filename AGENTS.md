@@ -198,7 +198,7 @@ Every tracked file appears below. If you add one, add a row.
 | `docs/KEYBOARD-INPUT-ARCHITECTURE.md` | General recommendations for profile-aware Unicode-to-physical-key input. |
 | `docs/GLX-EXTERNAL-VULKAN-PLAN.md` | External Vulkan architecture, ABI, tests, compatibility policy, and release gates. |
 | `THIRD-PARTY-NOTICES.md` | Explains artifact licensing and pinned-source provenance. |
-| `LICENSE` / `NOTICE` | Apache-2.0 licensing for original project code and patches; not a blanket license for Xvfb. |
+| `LICENSE-APACHE` / `LICENSE-MIT` / `NOTICE` | MIT OR Apache-2.0 licensing for original project code and patches; not a blanket license for Xvfb. |
 | `SECURITY.md` | Supported-version and private-reporting policy. |
 | `CONTRIBUTING.md` | Public contribution expectations and minimum local gates. |
 | `CODE_OF_CONDUCT.md` | Contributor Covenant, with the maintainer contact used for enforcement reports. |
@@ -577,7 +577,7 @@ a reviewed update. Never mistake a bot's green status for a closure audit.
 
 ## 9. Open-source compliance rules
 
-This repository's Apache-2.0 license covers original build files,
+This repository's MIT OR Apache-2.0 license covers original build files,
 documentation, automation, and project-authored patch content. It does **not**
 relicense X.Org or statically linked dependencies.
 
