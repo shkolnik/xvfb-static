@@ -2,7 +2,7 @@
 
 The `Xvfb` release binary is a statically linked build of X.Org X Server and
 its library dependencies. It is not covered solely by this repository's
-Apache-2.0 license.
+MIT OR Apache-2.0 license.
 
 The exact upstream source set is fixed by `flake.lock`. The build extracts
 license texts from those pinned Nix sources and places them in every release

@@ -249,6 +249,7 @@ new byte set gets a new immutable version tag.
 
 ## Licensing
 
-Original build code and patches are Apache-2.0 licensed. Xvfb and its linked
+Original build code and patches are licensed under either of
+[Apache-2.0](LICENSE-APACHE) or [MIT](LICENSE-MIT), at your option. Xvfb and its linked
 dependencies retain their respective licenses. Every archive carries the
 relevant texts; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
